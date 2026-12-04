@@ -1,0 +1,14 @@
+{
+  "shop_name": "Warung Mak Cik Aminah",
+  "items": [
+    {"name": "Nasi Lemak", "price": 5.00, "aliases": ["nasi lemak", "NL", "nasi lemak biasa", "椰浆饭"]},
+    {"name": "Nasi Lemak Ayam", "price": 9.50, "aliases": ["nasi lemak ayam goreng", "NL ayam"]},
+    {"name": "Mee Goreng", "price": 6.00, "aliases": ["mee goreng", "mi goreng", "炒面"]},
+    {"name": "Roti Canai", "price": 1.80, "aliases": ["roti kosong", "roti canai kosong"]},
+    {"name": "Extra Telur", "price": 1.50, "aliases": ["tambah telur", "add egg", "telur mata", "telur rebus"]},
+    {"name": "Extra Ayam", "price": 4.50, "aliases": ["tambah ayam", "add chicken"]},
+    {"name": "Teh Ais", "price": 2.50, "aliases": ["teh o ais", "teh peng", "iced tea", "冰奶茶"]},
+    {"name": "Kopi O", "price": 2.00, "aliases": ["kopi o kosong", "black coffee"]},
+    {"name": "Milo Ais", "price": 3.00, "aliases": ["milo peng", "iced milo", "milo dinosaur"]}
+  ]
+}
